@@ -1,0 +1,5 @@
+version,description,n_variables,f1_macro,f1_Demolition,f1_Road,f1_Residential,f1_Commercial,f1_Industrial,f1_Mega Projects
+V1,Géométrie seule,3,0.2738,0.0729,0.4566,0.6487,0.4317,0.0029,0.0299
+V2,+ Contexte environnant,21,0.3143,0.1767,0.5262,0.6833,0.4908,0.0085,0.0000
+V3,+ Trajectoire temporelle,52,0.5117,0.8281,0.7091,0.7921,0.6749,0.0405,0.0258
+V4,+ Images RGB,70,0.5074,0.8357,0.7195,0.8021,0.6796,0.0075,0.0000
