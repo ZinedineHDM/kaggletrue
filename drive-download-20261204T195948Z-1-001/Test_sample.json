@@ -1,0 +1,152 @@
+{
+    {
+        "type": "Feature",
+        "properties": {
+            "urban_type": "N,A",
+            "geography_type": "Barren Land",
+            "img_red_mean_date1": 203.33394383394383,
+            "img_green_mean_date1": 169.80148555148554,
+            "img_blue_mean_date1": 152.20065120065121,
+            "img_red_std_date1": 15.566235637911349,
+            "img_green_std_date1": 16.008454784074683,
+            "img_blue_std_date1": 17.248277729646599,
+            "img_red_mean_date2": 187.05128205128204,
+            "img_green_mean_date2": 158.30067155067155,
+            "img_blue_mean_date2": 140.51729751729752,
+            "img_red_std_date2": 24.17629203676492,
+            "img_green_std_date2": 22.166940966951032,
+            "img_blue_std_date2": 22.84390337464497,
+            "img_red_mean_date3": 194.9002849002849,
+            "img_green_mean_date3": 158.20543345543345,
+            "img_blue_mean_date3": 136.56461131461131,
+            "img_red_std_date3": 29.425890229385544,
+            "img_green_std_date3": 27.236229414142191,
+            "img_blue_std_date3": 25.622537845550049,
+            "img_red_mean_date4": 206.23412698412699,
+            "img_green_mean_date4": 160.04008954008955,
+            "img_blue_mean_date4": 143.07203907203908,
+            "img_red_std_date4": 26.200520306424899,
+            "img_green_std_date4": 24.249454434407859,
+            "img_blue_std_date4": 23.076722111521661,
+            "img_red_mean_date5": 199.28184778184777,
+            "img_green_mean_date5": 160.66564916564917,
+            "img_blue_mean_date5": 144.43915343915344,
+            "img_red_std_date5": 31.209412032826013,
+            "img_green_std_date5": 27.944901387352807,
+            "img_blue_std_date5": 27.719833239738119,
+            "date0": "06-07-2020",
+            "change_status_date0": "Materials Introduced",
+            "date1": "09-03-2014",
+            "change_status_date1": "Materials Introduced",
+            "date2": "12-10-2016",
+            "change_status_date2": "Materials Introduced",
+            "date3": "18-07-2019",
+            "change_status_date3": "Materials Introduced",
+            "date4": "20-02-2018",
+            "change_status_date4": "Materials Introduced",
+            "index": 0
+        },
+        "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+                [
+                    [
+                        2.90271970706607,
+                        35.431301799733156
+                    ],
+                    [
+                        2.902738547835891,
+                        35.430932608384687
+                    ],
+                    [
+                        2.903036860024736,
+                        35.430949069145449
+                    ],
+                    [
+                        2.90297091733036,
+                        35.43131590895667
+                    ],
+                    [
+                        2.90271970706607,
+                        35.431301799733156
+                    ]
+                ]
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "urban_type": "Rural",
+            "geography_type": "Desert",
+            "img_red_mean_date1": 172.06152460984393,
+            "img_green_mean_date1": 147.68547418967586,
+            "img_blue_mean_date1": 133.69447779111644,
+            "img_red_std_date1": 41.475539832511572,
+            "img_green_std_date1": 44.100324812235243,
+            "img_blue_std_date1": 45.832053460074796,
+            "img_red_mean_date2": 155.78091236494598,
+            "img_green_mean_date2": 135.13685474189677,
+            "img_blue_mean_date2": 121.1125450180072,
+            "img_red_std_date2": 42.975509043627937,
+            "img_green_std_date2": 45.455919026031246,
+            "img_blue_std_date2": 46.561138458281782,
+            "img_red_mean_date3": 159.23319327731093,
+            "img_green_mean_date3": 126.86074429771909,
+            "img_blue_mean_date3": 109.39195678271308,
+            "img_red_std_date3": 61.307663423791105,
+            "img_green_std_date3": 51.518197420643816,
+            "img_blue_std_date3": 44.706794901185518,
+            "img_red_mean_date4": 203.66656662665065,
+            "img_green_mean_date4": 154.97659063625451,
+            "img_blue_mean_date4": 141.50870348139256,
+            "img_red_std_date4": 23.220371248389373,
+            "img_green_std_date4": 24.229260720271856,
+            "img_blue_std_date4": 23.222582535445063,
+            "img_red_mean_date5": 203.359543817527,
+            "img_green_mean_date5": 163.4015606242497,
+            "img_blue_mean_date5": 147.29321728691477,
+            "img_red_std_date5": 26.396990366178823,
+            "img_green_std_date5": 23.630056398400381,
+            "img_blue_std_date5": 22.932154532398485,
+            "date0": "06-07-2020",
+            "change_status_date0": "Construction Done",
+            "date1": "09-03-2014",
+            "change_status_date1": "Land Cleared",
+            "date2": "12-10-2016",
+            "change_status_date2": "Construction Done",
+            "date3": "18-07-2019",
+            "change_status_date3": "Construction Done",
+            "date4": "20-02-2018",
+            "change_status_date4": "Construction Done",
+            "index": 1
+        },
+        "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+                [
+                    [
+                        2.904418516478334,
+                        35.421350094085227
+                    ],
+                    [
+                        2.904440497376459,
+                        35.421154916493364
+                    ],
+                    [
+                        2.904616344561463,
+                        35.421169025716871
+                    ],
+                    [
+                        2.90458808340673,
+                        35.421359500234232
+                    ],
+                    [
+                        2.904418516478334,
+                        35.421350094085227
+                    ]
+                ]
+            ]
+        }
+    },
+}
