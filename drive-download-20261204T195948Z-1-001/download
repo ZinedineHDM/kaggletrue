@@ -1,0 +1,7 @@
+# Données Kaggle (trop lourdes pour Git : ~830 Mo)
+data/*.geojson
+
+# Fichiers générés
+outputs/
+__pycache__/
+.DS_Store
